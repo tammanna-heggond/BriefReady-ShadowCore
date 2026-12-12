@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "Convert vague client project requests into evidence-backed project briefs, deliverables checklists, and prioritized client questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
